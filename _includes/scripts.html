@@ -347,12 +347,10 @@ if ($pageLayout === 'contact') {
     function timeZones() {
       var sin = moment().tz("Asia/Kuala_Lumpur").format('LT');
       var tok = moment().tz("Asia/Tokyo").format('LT');
-      var lon = moment().tz("Europe/London").format('LT');
       var cn = moment().tz("Asia/Shanghai").format('LT');
       var chi = moment().tz("America/Chicago").format('LT');
       $("#sgTime").html(sin);
       $("#jpTime").html(tok);
-      $("#ukTime").html(lon);
       $("#shTime").html(cn);
       $("#dlTime").html(cn);
       $("#ciTime").html(chi);

@@ -45,16 +45,6 @@
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://innocellence.com/jp</loc>
-  <lastmod>2021-06-01T04:38:06+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://innocellence.com/updates</loc>
-  <lastmod>2021-06-01T04:38:06+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
   <loc>https://innocellence.com/privacy</loc>
   <lastmod>2021-06-01T04:38:06+00:00</lastmod>
   <priority>0.80</priority>
@@ -96,21 +86,6 @@
 </url>
 <url>
   <loc>https://innocellence.com/cn/disclaimer</loc>
-  <lastmod>2021-06-01T04:38:06+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://innocellence.com/jp/contact</loc>
-  <lastmod>2021-06-01T04:38:06+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://innocellence.com/jp/privacy</loc>
-  <lastmod>2021-06-01T04:38:06+00:00</lastmod>
-  <priority>0.64</priority>
-</url>
-<url>
-  <loc>https://innocellence.com/jp/disclaimer</loc>
   <lastmod>2021-06-01T04:38:06+00:00</lastmod>
   <priority>0.64</priority>
 </url>
