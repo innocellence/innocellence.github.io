@@ -3,9 +3,9 @@
 <!DOCTYPE html>
 <!--  Last Published: Thu Jun 03 2021 02:17:23 GMT+0000 (Coordinated Universal Time)  -->
 <html data-wf-page="60a1dccb59353a49997bc32f" data-wf-site="5d22a760d635078c7f7c2931">
+
 <head>
-  <meta http-equiv='Content-Security-Policy' 
-    content="default-src 'none'; 
+  <meta http-equiv='Content-Security-Policy' content="default-src 'none'; 
              script-src 'self' 'nonce-core' 'nonce-gtag' 'nonce-touch' 'unsafe-eval' *.innocellence.com code.jquery.com www.googletagmanager.com google-analytics.com; 
              style-src 'self' *.innocellence.com 'unsafe-inline'; 
              img-src 'self' data: * 'unsafe-inline'; 
@@ -20,12 +20,15 @@
              connect-src 'self' data: * google-analytics.com;">
   <meta charset="utf-8">
   <title>Join us | InnoCellence</title>
-  <meta content="Join the InnoCellence team. Check our current openings below. Email careers@innocellence.com to apply." name="description">
+  <meta content="Join the InnoCellence team. Check our current openings below. Email careers@innocellence.com to apply."
+    name="description">
   <meta content="Join us | InnoCellence" property="og:title">
-  <meta content="Join the InnoCellence team. Check our current openings below. Email careers@innocellence.com to apply." property="og:description">
+  <meta content="Join the InnoCellence team. Check our current openings below. Email careers@innocellence.com to apply."
+    property="og:description">
   <meta content="https://innocellence.com/images/Join-us.png" property="og:image">
   <meta content="Join us | InnoCellence" property="twitter:title">
-  <meta content="Join the InnoCellence team. Check our current openings below. Email careers@innocellence.com to apply." property="twitter:description">
+  <meta content="Join the InnoCellence team. Check our current openings below. Email careers@innocellence.com to apply."
+    property="twitter:description">
   <meta content="https://innocellence.com/images/Join-us.png" property="twitter:image">
   <meta property="og:type" content="website">
   <meta content="summary_large_image" name="twitter:card">
@@ -35,189 +38,219 @@
   <link href="{{ site.baseurl }}/css/webflow.css" rel="stylesheet" type="text/css">
   <link href="{{ site.baseurl }}/css/ic-corporate.webflow.css" rel="stylesheet" type="text/css">
   <!-- [if lt IE 9]><script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js" type="text/javascript"></script><![endif] -->
-  <script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script>
+  <script
+    type="text/javascript">!function (o, c) { var n = c.documentElement, t = " w-mod-"; n.className += t + "js", ("ontouchstart" in o || o.DocumentTouch && c instanceof DocumentTouch) && (n.className += t + "touch") }(window, document);</script>
   <link href="{{ site.baseurl }}/images/favicon.ico" rel="shortcut icon" type="image/x-icon">
   <link href="{{ site.baseurl }}/images/webclip.png" rel="apple-touch-icon">
   <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-29851112-1"></script>
-  <script type="text/javascript">window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-29851112-1', {'anonymize_ip': false});</script>
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+  <script
+    type="text/javascript">window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'UA-29851112-1', { 'anonymize_ip': false });</script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+    integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
   <style>
-/*****************/
-/** Helpers **/
-/*****************/
-  .w-webflow-badge {
-    display: none !important;
-    opacity: none !important;
-  }
-  .helpergrid, .gridlinetemp {
-  	pointer-events: none;
-  }
-/*****************/
-/** Root **/
-/*****************/
-  :root {
-    --red: #EF4B46;
-    --blue: #375EB4;
-    --green: #16B391;
-    --sky: #22A1CC;
-    --gold: #FFC108;
-    --black: #1D202B;
-    --grey: #F8F9FC;
-    --white: #FFFFFF;
-    --headingcolor: #0A2540;
-    --bodycolor: #425466;
-    --transition-timing: cubic-bezier(0.19, 1, 0.22, 1);
-    --transition-duration: 650ms;
-    --max_width: 1800px;
-    --massive: 1600px;
-    --huge: 1280px;
-    --large: 1024px;
-    --medium: 900px;
-    --small: 768px;
-    --base_font: ProximaNova Alt,-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
-    --gutter: 1rem;
-    --gap: 2rem;
-    --vertical: 5vw;
-    --columns: 12
-  }
-/*****************/
-/** Cursor **/
-/*****************/
-  ::selection {
-    color: var(--white);
-    background: var(--blue);
-  }
-  ::-moz-selection {
-    color: var(--white);
-    background: var(--blue);
-  }
-/*****************/
-/** Lists **/
-/*****************/
-  ul li:before {
-    content: "\2022";
-    color: var(--red);
-    font-weight: bold;
-    display: inline-block;
-    width: 1em;
-    margin-left: -1em;
-    font-size: 1.2em;
-    line-height: 1;
-  }
-/*****************/
-/** Overflow **/
-/*****************/
-  .no_overflow {
-    overflow: hidden;
-  }
-  @media only screen and (max-width: 1024px) {
-    .no_overflow {
-      overflow: auto;
+    /*****************/
+    /** Helpers **/
+    /*****************/
+    .w-webflow-badge {
+      display: none !important;
+      opacity: none !important;
     }
-  }
-/*****************/
-/** No Scroll **/
-/*****************/
-  .no_scroll {
-    overflow: auto;
-  }
-  @media only screen and (max-width: 767px) {
-    .no_scroll {
+
+    .helpergrid,
+    .gridlinetemp {
+      pointer-events: none;
+    }
+
+    /*****************/
+    /** Root **/
+    /*****************/
+    :root {
+      --red: #EF4B46;
+      --blue: #375EB4;
+      --green: #16B391;
+      --sky: #22A1CC;
+      --gold: #FFC108;
+      --black: #1D202B;
+      --grey: #F8F9FC;
+      --white: #FFFFFF;
+      --headingcolor: #0A2540;
+      --bodycolor: #425466;
+      --transition-timing: cubic-bezier(0.19, 1, 0.22, 1);
+      --transition-duration: 650ms;
+      --max_width: 1800px;
+      --massive: 1600px;
+      --huge: 1280px;
+      --large: 1024px;
+      --medium: 900px;
+      --small: 768px;
+      --base_font: ProximaNova Alt, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+      --gutter: 1rem;
+      --gap: 2rem;
+      --vertical: 5vw;
+      --columns: 12
+    }
+
+    /*****************/
+    /** Cursor **/
+    /*****************/
+    ::selection {
+      color: var(--white);
+      background: var(--blue);
+    }
+
+    ::-moz-selection {
+      color: var(--white);
+      background: var(--blue);
+    }
+
+    /*****************/
+    /** Lists **/
+    /*****************/
+    ul li:before {
+      content: "\2022";
+      color: var(--red);
+      font-weight: bold;
+      display: inline-block;
+      width: 1em;
+      margin-left: -1em;
+      font-size: 1.2em;
+      line-height: 1;
+    }
+
+    /*****************/
+    /** Overflow **/
+    /*****************/
+    .no_overflow {
       overflow: hidden;
     }
-  }
-/*****************/
-/** Section **/
-/*****************/
-  .sectionclip {
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 90%);
-  }
-/*****************/
-/** Carousel **/
-/*****************/
-  .w-slider-dot {
-  	width: 10px;
-    height: 10px;
-    margin: 0 4px 8px;
-  }
-  .w-slider-nav-invert > div {
-  	background-color: rgba(105, 105, 105, 0.2);
-  }
-  .w-slider-nav-invert > div.w-active {
-    background-color: var(--red);
-  }
-/*****************/
-/** Navigation **/
-/*****************/
-  .nav__trigger:hover .nav__trigger--top,
-  .nav__trigger:hover .nav__trigger--bottom {
-  	background: var(--blue);
-  }
-  .nav__trigger:hover .nav__trigger--top {
-  	transform: translateX(4px);
-  }
-  .nav__trigger:hover .nav__trigger--bottom {
-  	transform: translateX(-4px);
-  }
-  .navigation {
-  	transition: transform .4s, background .2s .3s, padding .3s 0s;
-  }
-  .mobile_navigation {
-    visibility: hidden;
-    transition: opacity .2s 0s;
-  }
-  .mobile__link.w--current:before {
-    display: block;
-    content: '';
-    width: 40px;
-    height: 2px;
-    background: var(--red);
-    position: absolute;
-    left: 50%;
-    transform: translate(-50%);
-    z-index: -1;
-    bottom: 4px;
-  }
-@media only screen and (max-width: 767px) {
-  .navigation.expanded {
-  	background: var(--white);
-    padding: var(--gutter);
-    height: 100vh;
-    overflow-y: scroll;
-    z-index: 1001;
-    transition: transform .4s, background .2s, padding .3s .2s;
-  }
-  .navigation.expanded .nav__trigger--top {
-  	transform-origin: 27px 5px;
-    transform: rotate(-45deg) !important;
-    background: var(--red) !important;
-  }
-  .navigation.expanded .nav__trigger--bottom {
-  	transform-origin: 28px -2px;
-    transform: rotate(45deg) !important;
-    background: var(--red) !important;
-  }
-  .navigation.expanded .mobile_navigation {
-    opacity: 1;
-    height: auto;
-    visibility: visible;
-    transition: opacity .4s .5s;
-    max-height: none;
-  }
-}
-@media only screen and (min-width: 768px) {
-  .navigation.invisible {
-  	/** background-color: transparent; **/
-    /** border-bottom-color: transparent; **/
-  }
-}
-</style>
+
+    @media only screen and (max-width: 1024px) {
+      .no_overflow {
+        overflow: auto;
+      }
+    }
+
+    /*****************/
+    /** No Scroll **/
+    /*****************/
+    .no_scroll {
+      overflow: auto;
+    }
+
+    @media only screen and (max-width: 767px) {
+      .no_scroll {
+        overflow: hidden;
+      }
+    }
+
+    /*****************/
+    /** Section **/
+    /*****************/
+    .sectionclip {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 90%);
+    }
+
+    /*****************/
+    /** Carousel **/
+    /*****************/
+    .w-slider-dot {
+      width: 10px;
+      height: 10px;
+      margin: 0 4px 8px;
+    }
+
+    .w-slider-nav-invert>div {
+      background-color: rgba(105, 105, 105, 0.2);
+    }
+
+    .w-slider-nav-invert>div.w-active {
+      background-color: var(--red);
+    }
+
+    /*****************/
+    /** Navigation **/
+    /*****************/
+    .nav__trigger:hover .nav__trigger--top,
+    .nav__trigger:hover .nav__trigger--bottom {
+      background: var(--blue);
+    }
+
+    .nav__trigger:hover .nav__trigger--top {
+      transform: translateX(4px);
+    }
+
+    .nav__trigger:hover .nav__trigger--bottom {
+      transform: translateX(-4px);
+    }
+
+    .navigation {
+      transition: transform .4s, background .2s .3s, padding .3s 0s;
+    }
+
+    .mobile_navigation {
+      visibility: hidden;
+      transition: opacity .2s 0s;
+    }
+
+    .mobile__link.w--current:before {
+      display: block;
+      content: '';
+      width: 40px;
+      height: 2px;
+      background: var(--red);
+      position: absolute;
+      left: 50%;
+      transform: translate(-50%);
+      z-index: -1;
+      bottom: 4px;
+    }
+
+    @media only screen and (max-width: 767px) {
+      .navigation.expanded {
+        background: var(--white);
+        padding: var(--gutter);
+        height: 100vh;
+        overflow-y: scroll;
+        z-index: 1001;
+        transition: transform .4s, background .2s, padding .3s .2s;
+      }
+
+      .navigation.expanded .nav__trigger--top {
+        transform-origin: 27px 5px;
+        transform: rotate(-45deg) !important;
+        background: var(--red) !important;
+      }
+
+      .navigation.expanded .nav__trigger--bottom {
+        transform-origin: 28px -2px;
+        transform: rotate(45deg) !important;
+        background: var(--red) !important;
+      }
+
+      .navigation.expanded .mobile_navigation {
+        opacity: 1;
+        height: auto;
+        visibility: visible;
+        transition: opacity .4s .5s;
+        max-height: none;
+      }
+    }
+
+    @media only screen and (min-width: 768px) {
+      .navigation.invisible {
+        /** background-color: transparent; **/
+        /** border-bottom-color: transparent; **/
+      }
+    }
+  </style>
   <html lang="en">
   <!--  Translations  -->
   <link rel="alternate" hreflang="en" href="/careers">
   <link rel="alternate" hreflang="zh" href="/cn/careers">
+
   </html>
 </head>
+
 <body data-layout="join" class="body">
   <div id="systemCheck" class="systemcheck">
     <div class="popup"></div>
@@ -226,9 +259,12 @@
     <div class="navcontainer">
       <div class="nav nav__left">
         <a href="{{ site.baseurl }}/" class="logolink w-inline-block">
-          <div class="logo w-embed"><svg viewbox="0 0 450 450" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+          <div class="logo w-embed"><svg viewbox="0 0 450 450" version="1.1" xmlns="http://www.w3.org/2000/svg"
+              xmlns:xlink="http://www.w3.org/1999/xlink">
               <g id="logo" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
-                <path d="M101.097106,421 C47.1429763,381.754771 12,317.65459 12,245.24095 C12,125.814371 107.587206,29 225.5,29 C343.412794,29 439,125.814371 439,245.24095 C439,317.65459 403.857024,381.754771 349.902894,421 L225.5,29 L101.097106,421 Z" id="Path" fill="#EF4B46"></path>
+                <path
+                  d="M101.097106,421 C47.1429763,381.754771 12,317.65459 12,245.24095 C12,125.814371 107.587206,29 225.5,29 C343.412794,29 439,125.814371 439,245.24095 C439,317.65459 403.857024,381.754771 349.902894,421 L225.5,29 L101.097106,421 Z"
+                  id="Path" fill="#EF4B46"></path>
               </g>
             </svg></div>
         </a>
@@ -335,8 +371,10 @@
                   <div class="richcontent w-richtext">
                     <h3>Responsibilities</h3>
                     <ul role="list">
-                      <li>Work with business analysts, business users to understand the overall business environment and key challenges.</li>
-                      <li>Represent the needs of the local team to the corporate global architecture community and contribute to the development of the Enterprise Information Systems Architecture.</li>
+                      <li>Work with business analysts, business users to understand the overall business environment and
+                        key challenges.</li>
+                      <li>Represent the needs of the local team to the corporate global architecture community and
+                        contribute to the development of the Enterprise Information Systems Architecture.</li>
                       <li>Consult with project teams on the application of standard Information Architecture.</li>
                       <li>Conduct architecture reviews to ensure the right design principles are followed.</li>
                       <li>Liaising with architecture teams and subject matter experts from other regions.</li>
@@ -346,8 +384,10 @@
                     <ul role="list">
                       <li>Degree (or above) in Computer Science or equivalent.</li>
                       <li>8+ years software developing experience with 5+ years working as architect</li>
-                      <li>Solid understanding of the following technologies (.NET, node, XML, Web Services, Single Sign-On, Mobile technologies) and databases (Oracle, MS SQL).</li>
-                      <li>Understand Enterprise Architecture principles and preferably knowledge/certified with TOGAF.</li>
+                      <li>Solid understanding of the following technologies (.NET, node, XML, Web Services, Single
+                        Sign-On, Mobile technologies) and databases (Oracle, MS SQL).</li>
+                      <li>Understand Enterprise Architecture principles and preferably knowledge/certified with TOGAF.
+                      </li>
                       <li>Exemplary communication skills in both Mandarin and English</li>
                       <li>Strong teamwork and interpersonal skills.</li>
                       <li>Ability to manage multiple priority projects.</li>
@@ -356,9 +396,12 @@
                       <li>Must be a strong, articulate communicator.</li>
                       <li>Pharmaceutical experience will be a plus.</li>
                     </ul>
-                    <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights for China will be considered.</p>
+                    <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights
+                      for China will be considered.</p>
                   </div>
-                  <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply now</a>
+                  <a data-mode="popup" data-size="100" data-submit-close-delay="0"
+                    href="mailto:careers@innocellence.com" target="_blank" class="typeform-share link w-button">Apply
+                    now</a>
                 </div>
               </div>
             </nav>
@@ -388,16 +431,23 @@
               <div class="col col-12 jobdetails">
                 <div class="card">
                   <div class="richcontent w-richtext">
-                    <p>This role is 50% hands-on design, 50% direction/strategy and forms part of our studio design team based in Singapore, answering directly to the Head of Design.</p>
-                    <p>Experience Designers play a crucial role in all aspects of the digital solutions we build – working directly with our client’s senior management teams to define the digital experience, researching user behaviour, presenting and executing design concepts.</p>
-                    <p>In addition, you will provide strong direction and leadership to our studio designers, educating and guiding them through the design process.</p>
+                    <p>This role is 50% hands-on design, 50% direction/strategy and forms part of our studio design team
+                      based in Singapore, answering directly to the Head of Design.</p>
+                    <p>Experience Designers play a crucial role in all aspects of the digital solutions we build –
+                      working directly with our client’s senior management teams to define the digital experience,
+                      researching user behaviour, presenting and executing design concepts.</p>
+                    <p>In addition, you will provide strong direction and leadership to our studio designers, educating
+                      and guiding them through the design process.</p>
                     <h3>Responsibilities</h3>
                     <ul role="list">
                       <li>Provide estimation, design planning and design strategy for a range of digital projects </li>
-                      <li>Lead client discussions, propose a broad range of design solutions across various digital platforms e.g. Web, App, WeChat, large screen, etc. </li>
-                      <li>Present UX to our client’s mid/top-level management teams, justify and support your ideas with research where appropriate </li>
+                      <li>Lead client discussions, propose a broad range of design solutions across various digital
+                        platforms e.g. Web, App, WeChat, large screen, etc. </li>
+                      <li>Present UX to our client’s mid/top-level management teams, justify and support your ideas with
+                        research where appropriate </li>
                       <li>Write clear design briefs and provide detailed design direction to team members </li>
-                      <li>Create interface wireframes/concepts/prototypes, that incorporate the latest trends, adhere to UX best practices, and meet user/client needs </li>
+                      <li>Create interface wireframes/concepts/prototypes, that incorporate the latest trends, adhere to
+                        UX best practices, and meet user/client needs </li>
                       <li>Define, develop, and maintain design systems across products </li>
                       <li>Direct and critique other design team members, providing feedback and leading by example </li>
                       <li>Evangelize user-centered design, design standards, and best practices </li>
@@ -409,16 +459,24 @@
                       <li>Advanced understanding of UX/UCD/Usability principles, academic or on-the-job experience </li>
                       <li>An online portfolio that demonstrates your ability to articulate your process or ideas </li>
                       <li>Significant experience as a principal designer, or as a leader of a design team </li>
-                      <li>Experience with UX research/analysis tools such as Loopback, Usability Hub, Typeform, etc. </li>
-                      <li>Experience running workshops with project stakeholders to identify user needs and insights </li>
+                      <li>Experience with UX research/analysis tools such as Loopback, Usability Hub, Typeform, etc.
+                      </li>
+                      <li>Experience running workshops with project stakeholders to identify user needs and insights
+                      </li>
                       <li>Experience using UX/UI design software such as Sketch, Axure, Invision, etc. </li>
                       <li>Familiar with design systems, styleguides, grid-based design, and development handover </li>
-                      <li>Proven history of providing design strategy and direction, must be comfortable giving and receiving constructive design feedback and be able to approach clients with a positive attitude when providing solutions and suggestions </li>
-                      <li>Good command of Mandarin (written and spoken) is beneficial as some of our clients are based in China</li>
+                      <li>Proven history of providing design strategy and direction, must be comfortable giving and
+                        receiving constructive design feedback and be able to approach clients with a positive attitude
+                        when providing solutions and suggestions </li>
+                      <li>Good command of Mandarin (written and spoken) is beneficial as some of our clients are based
+                        in China</li>
                     </ul>
-                    <p>This position is based in <strong>Singapore.</strong> Only candidates with unrestricted work rights for Singapore will be considered.</p>
+                    <p>This position is based in <strong>Singapore.</strong> Only candidates with unrestricted work
+                      rights for Singapore will be considered.</p>
                   </div>
-                  <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply now</a>
+                  <a data-mode="popup" data-size="100" data-submit-close-delay="0"
+                    href="mailto:careers@innocellence.com" target="_blank" class="typeform-share link w-button">Apply
+                    now</a>
                 </div>
               </div>
             </nav>
@@ -438,7 +496,10 @@
                 <div class="card">
                   <div class="richcontent w-richtext">
                     <p>Motion Graphic Designers design and create animated video productions for our clients.</p>
-                    <p>As a Motion Graphic Designer, you will work with our creative and content teams to translate client messaging from script to storyboard. You will be expected to create and combine animation, audio, voice-over and effects to produce engaging video productions and campaigns. This role involves working as part of the studio design team based in our Singapore office.</p>
+                    <p>As a Motion Graphic Designer, you will work with our creative and content teams to translate
+                      client messaging from script to storyboard. You will be expected to create and combine animation,
+                      audio, voice-over and effects to produce engaging video productions and campaigns. This role
+                      involves working as part of the studio design team based in our Singapore office.</p>
                     <h3>Responsibilities</h3>
                     <ul role="list">
                       <li>Collaborate with clients and internal/external teams to produce beautiful animated videos</li>
@@ -446,25 +507,36 @@
                       <li>Manipulate raw footage, illustrations and typography with flare and style</li>
                       <li>Work with the Creative Team to create enticing motion design that enhances campaigns</li>
                       <li>Come up with ideas and initiatives independently</li>
-                      <li>Manage time effectively, multi-tasking to meet deadlines whilst maintaining high quality output</li>
-                      <li>Communicate ideas, giving and receiving constructive feedback and be able to approach clients with a positive attitude when providing solutions and suggestions</li>
-                      <li>Stay up-to-date on the latest graphic trends and help to establish and promote best practices within our organization</li>
+                      <li>Manage time effectively, multi-tasking to meet deadlines whilst maintaining high quality
+                        output</li>
+                      <li>Communicate ideas, giving and receiving constructive feedback and be able to approach clients
+                        with a positive attitude when providing solutions and suggestions</li>
+                      <li>Stay up-to-date on the latest graphic trends and help to establish and promote best practices
+                        within our organization</li>
                     </ul>
                     <h3>Requirements</h3>
                     <ul role="list">
                       <li>Certification in a design or multimedia-related discipline</li>
-                      <li>An online portfolio that demonstrates effective use of animation, visual effects, editing and video production</li>
-                      <li>Expert knowledge of After Effects, Premier Pro, Audition and Video Compression Software is essential</li>
-                      <li>Must be a team player and be able to work independently with minimal direction or supervision</li>
+                      <li>An online portfolio that demonstrates effective use of animation, visual effects, editing and
+                        video production</li>
+                      <li>Expert knowledge of After Effects, Premier Pro, Audition and Video Compression Software is
+                        essential</li>
+                      <li>Must be a team player and be able to work independently with minimal direction or supervision
+                      </li>
                       <li>Must be comfortable managing multiple projects simultaneously in a fast-paced environment</li>
-                      <li>Must have experience delivering animated banners/graphics in a range of formats (e.g. gif)</li>
-                      <li>Experience using 3D motion design or Game Design (e.g. Cinema 4D, Maya, Unity) is beneficial</li>
+                      <li>Must have experience delivering animated banners/graphics in a range of formats (e.g. gif)
+                      </li>
+                      <li>Experience using 3D motion design or Game Design (e.g. Cinema 4D, Maya, Unity) is beneficial
+                      </li>
                       <li>Experience in HTML5 animation is beneficial</li>
                       <li>Good command of Mandarin (written and spoken) is beneficial</li>
                     </ul>
-                    <p>This position is based in <strong>Singapore.</strong> Only candidates with unrestricted work rights for Singapore will be considered.</p>
+                    <p>This position is based in <strong>Singapore.</strong> Only candidates with unrestricted work
+                      rights for Singapore will be considered.</p>
                   </div>
-                  <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply now</a>
+                  <a data-mode="popup" data-size="100" data-submit-close-delay="0"
+                    href="mailto:careers@innocellence.com" target="_blank" class="typeform-share link w-button">Apply
+                    now</a>
                 </div>
               </div>
               <div class="col space__large"></div>
@@ -484,11 +556,17 @@
               <div class="col col-12 jobdetails">
                 <div class="card">
                   <div class="richcontent w-richtext">
-                    <p>Plan and work with senior UI/UX designers to create UI/UX mock-ups, wireframe and prototypes for multiple digital products. Learn about platform design guidelines and generate professional digital products that are usable and compliant in the development process. A team player able to collaborate and willing to explore design options for internal discussion</p>
+                    <p>Plan and work with senior UI/UX designers to create UI/UX mock-ups, wireframe and prototypes for
+                      multiple digital products. Learn about platform design guidelines and generate professional
+                      digital products that are usable and compliant in the development process. A team player able to
+                      collaborate and willing to explore design options for internal discussion</p>
                     <h3>Responsibilities</h3>
                     <ul role="list">
-                      <li>Graduating or have recently graduated from a design course/programme (e.g. Interaction, user experience, visual communications, HCI or related field) </li>
-                      <li>Proficient in design tools such as Sketch and InVision. Candidates who have hands-on experience for other design tools such as Photoshop, Illustrator, InDesign are also welcome to apply </li>
+                      <li>Graduating or have recently graduated from a design course/programme (e.g. Interaction, user
+                        experience, visual communications, HCI or related field) </li>
+                      <li>Proficient in design tools such as Sketch and InVision. Candidates who have hands-on
+                        experience for other design tools such as Photoshop, Illustrator, InDesign are also welcome to
+                        apply </li>
                       <li>Understanding of user-centred design principles </li>
                       <li>Possess good attitude, a strong sense of responsibility and is self-motivated </li>
                       <li>Team player with strong communications skills </li>
@@ -499,9 +577,12 @@
                       <li>Please state your availability clearly in the comments section (Start date, End date) </li>
                       <li>Full-time interns preferred (6 months and above</li>
                     </ul>
-                    <p>This position is based in <strong>Singapore.</strong> Only candidates with unrestricted work rights for Singapore will be considered.</p>
+                    <p>This position is based in <strong>Singapore.</strong> Only candidates with unrestricted work
+                      rights for Singapore will be considered.</p>
                   </div>
-                  <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply now</a>
+                  <a data-mode="popup" data-size="100" data-submit-close-delay="0"
+                    href="mailto:careers@innocellence.com" target="_blank" class="typeform-share link w-button">Apply
+                    now</a>
                 </div>
               </div>
               <div class="col space__large"></div>
@@ -534,9 +615,12 @@
                   <div class="richcontent w-richtext">
                     <h3>Responsibilities</h3>
                     <ul role="list">
-                      <li>Responsible for the maintenance and growth of sales margin and strategic relations with assigned customers or prospects by segment or geography.</li>
-                      <li>Accomplish measure and report performance against assigned objectives of targeted accounts.</li>
-                      <li>Identify key growth opportunities and advance the relationships with customers in order to fully develop opportunities for growth , profitability and strategic positioning.</li>
+                      <li>Responsible for the maintenance and growth of sales margin and strategic relations with
+                        assigned customers or prospects by segment or geography.</li>
+                      <li>Accomplish measure and report performance against assigned objectives of targeted accounts.
+                      </li>
+                      <li>Identify key growth opportunities and advance the relationships with customers in order to
+                        fully develop opportunities for growth , profitability and strategic positioning.</li>
                       <li>Deliver pre-sales and post-sales support and consultation.</li>
                       <li>Participate in bidding and tendering.</li>
                     </ul>
@@ -551,9 +635,12 @@
                       <li>Good sense of responsibility and execution</li>
                       <li>Extensive working experience in the pharmaceutical industry would be an advantage</li>
                     </ul>
-                    <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights for China will be considered.</p>
+                    <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights
+                      for China will be considered.</p>
                   </div>
-                  <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply now</a>
+                  <a data-mode="popup" data-size="100" data-submit-close-delay="0"
+                    href="mailto:careers@innocellence.com" target="_blank" class="typeform-share link w-button">Apply
+                    now</a>
                 </div>
               </div>
             </nav>
@@ -573,27 +660,33 @@
                 <div class="card">
                   <div class="richcontent w-richtext">
                     <h3>Responsibilities</h3>
-                      <ul role="list">
-                        <li>Responsible for the maintenance and growth of sales margin and strategic relations with assigned customers or prospects by segment or geography.</li>
-                        <li>Accomplish measure and report performance against assigned objectives of targeted accounts.</li>
-                        <li>Identify key growth opportunities and advance the relationships with customers in order to fully develop opportunities for growth , profitability and strategic positioning.</li>
-                        <li>Deliver pre-sales and post-sales support and consultation.</li>
-                        <li>Participate in bidding and tendering.</li>
-                      </ul>
-                      <h3>Requirements</h3>
-                      <ul role="list">
-                        <li>10 years key account management experience in IT industry</li>
-                        <li>Strong negotiation skills resilience and result-driven</li>
-                        <li>Ability to decode the customer needs and to design adapted solutions</li>
-                        <li>Strong analytical and problem solving skills</li>
-                        <li>Strong verbal and written communication skills as well as negotiation capabilities</li>
-                        <li>Fluent in both spoken and written English</li>
-                        <li>Good sense of responsibility and execution</li>
-                        <li>Extensive working experience in the pharmaceutical industry would be an advantage</li>
-                      </ul>
-                      <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights for China will be considered.</p>
+                    <ul role="list">
+                      <li>Responsible for the maintenance and growth of sales margin and strategic relations with
+                        assigned customers or prospects by segment or geography.</li>
+                      <li>Accomplish measure and report performance against assigned objectives of targeted accounts.
+                      </li>
+                      <li>Identify key growth opportunities and advance the relationships with customers in order to
+                        fully develop opportunities for growth , profitability and strategic positioning.</li>
+                      <li>Deliver pre-sales and post-sales support and consultation.</li>
+                      <li>Participate in bidding and tendering.</li>
+                    </ul>
+                    <h3>Requirements</h3>
+                    <ul role="list">
+                      <li>10 years key account management experience in IT industry</li>
+                      <li>Strong negotiation skills resilience and result-driven</li>
+                      <li>Ability to decode the customer needs and to design adapted solutions</li>
+                      <li>Strong analytical and problem solving skills</li>
+                      <li>Strong verbal and written communication skills as well as negotiation capabilities</li>
+                      <li>Fluent in both spoken and written English</li>
+                      <li>Good sense of responsibility and execution</li>
+                      <li>Extensive working experience in the pharmaceutical industry would be an advantage</li>
+                    </ul>
+                    <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights
+                      for China will be considered.</p>
                   </div>
-                  <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply now</a>
+                  <a data-mode="popup" data-size="100" data-submit-close-delay="0"
+                    href="mailto:careers@innocellence.com" target="_blank" class="typeform-share link w-button">Apply
+                    now</a>
                 </div>
               </div>
               <div class="col space__large"></div>
@@ -614,31 +707,40 @@
                 <div class="card">
                   <div class="richcontent w-richtext">
                     <h3>Responsibilities</h3>
-                      <ul role="list">
-                        <li>Work with clients to understand project background and key challenges</li>
-                        <li>Create and execute project work plansDocument, assess and manage project related tasks, risks and issues</li>
-                        <li>Facilitate regular meetings to review progress, milestones and goals with stakeholders</li>
-                        <li>Negotiate and manage customer expectations</li>
-                        <li>Establish and manage an effective team to deliver project results with high quality and high customer satisfaction</li>
-                        <li>Coordinate and work closely with cross-functional teams to ensure on-time delivery of projects</li>
-                        <li>Liaise with teams and subject matter experts from global regions</li>
-                        <li>Work with virtual teams and clients across geographies.</li>
-                      </ul>
-                      <h3>Requirements</h3>
-                      <ul role="list">
-                        <li>Bachelor degree (or above) in Computer Science or equivalent</li>
-                        <li>10+ years of work experience in software</li>
-                        <li>8+ years of project management experience</li>
-                        <li>Nice to have skills and experience in software development technologies, e.g. web development, mobile app development etc.</li>
-                        <li>Knowledge of SDLC and understanding of Agile methodologies (Scrum, XP); preferably with PMI/PMP certification</li>
-                        <li>Strong teamwork and interpersonal skills</li>
-                        <li>Ability to negotiate and influence</li>
-                        <li>Prior experience in Pharmaceutical industry will be a plus</li>
-                        <li>Able to speak fluently in English and Mandarin to communication with our English and Mandarin speaking clients.</li>
-                      </ul>
-                      <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights for China will be considered.</p>
+                    <ul role="list">
+                      <li>Work with clients to understand project background and key challenges</li>
+                      <li>Create and execute project work plansDocument, assess and manage project related tasks, risks
+                        and issues</li>
+                      <li>Facilitate regular meetings to review progress, milestones and goals with stakeholders</li>
+                      <li>Negotiate and manage customer expectations</li>
+                      <li>Establish and manage an effective team to deliver project results with high quality and high
+                        customer satisfaction</li>
+                      <li>Coordinate and work closely with cross-functional teams to ensure on-time delivery of projects
+                      </li>
+                      <li>Liaise with teams and subject matter experts from global regions</li>
+                      <li>Work with virtual teams and clients across geographies.</li>
+                    </ul>
+                    <h3>Requirements</h3>
+                    <ul role="list">
+                      <li>Bachelor degree (or above) in Computer Science or equivalent</li>
+                      <li>10+ years of work experience in software</li>
+                      <li>8+ years of project management experience</li>
+                      <li>Nice to have skills and experience in software development technologies, e.g. web development,
+                        mobile app development etc.</li>
+                      <li>Knowledge of SDLC and understanding of Agile methodologies (Scrum, XP); preferably with
+                        PMI/PMP certification</li>
+                      <li>Strong teamwork and interpersonal skills</li>
+                      <li>Ability to negotiate and influence</li>
+                      <li>Prior experience in Pharmaceutical industry will be a plus</li>
+                      <li>Able to speak fluently in English and Mandarin to communication with our English and Mandarin
+                        speaking clients.</li>
+                    </ul>
+                    <p>This position is based in <strong>China.</strong> Only candidates with unrestricted work rights
+                      for China will be considered.</p>
                   </div>
-                  <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply now</a>
+                  <a data-mode="popup" data-size="100" data-submit-close-delay="0"
+                    href="mailto:careers@innocellence.com" target="_blank" class="typeform-share link w-button">Apply
+                    now</a>
                 </div>
               </div>
               <div class="col space__large"></div>
@@ -657,12 +759,14 @@
       </div>
       <div class="row align-baseline">
         <div class="col col-12">
-          <div>Email <a href="mailto:careers@innocellence.com">careers@innocellence.com</a> or click the button below to submit your application.</div>
-          <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="https://form.typeform.com/to/niyORMOH?typeform-medium=embed-snippet" target="_blank" class="typeform-share link w-button">Apply Now</a>
+          <div>Email <a href="mailto:careers@innocellence.com">careers@innocellence.com</a> or click the button below to
+            submit your application.</div>
+          <a data-mode="popup" data-size="100" data-submit-close-delay="0" href="mailto:careers@innocellence.com"
+            target="_blank" class="typeform-share link w-button">Apply Now</a>
         </div>
       </div>
       <div class="w-embed w-script">
-        <script> (function() { var qs,js,q,s,d=document, gi=d.getElementById, ce=d.createElement, gt=d.getElementsByTagName, id="typef_orm_share", b="https://embed.typeform.com/"; if(!gi.call(d,id)){ js=ce.call(d,"script"); js.id=id; js.src=b+"embed.js"; q=gt.call(d,"script")[0]; q.parentNode.insertBefore(js,q) } })() </script>
+        <script> (function () { var qs, js, q, s, d = document, gi = d.getElementById, ce = d.createElement, gt = d.getElementsByTagName, id = "typef_orm_share", b = "https://embed.typeform.com/"; if (!gi.call(d, id)) { js = ce.call(d, "script"); js.id = id; js.src = b + "embed.js"; q = gt.call(d, "script")[0]; q.parentNode.insertBefore(js, q) } })() </script>
       </div>
     </div>
   </div>
@@ -748,7 +852,8 @@
   </div>
   <div class="cookie">
     <div class="cookie__content">
-      <div class="text__small">This site uses cookies.<br>‍<a href="{{ site.baseurl }}/privacy">Click here</a> to view our policy.<br></div>
+      <div class="text__small">This site uses cookies.<br>‍<a href="{{ site.baseurl }}/privacy">Click here</a> to view
+        our policy.<br></div>
       <div class="space__small"></div>
       <a id="cookie__remove" href="#" class="text__link text__small w-inline-block">
         <div class="icon icon__left">check</div>
@@ -760,7 +865,8 @@
     </div>
   </div>
 
-    {% include scripts.html %}
-    
+  {% include scripts.html %}
+
 </body>
+
 </html>
