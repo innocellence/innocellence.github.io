@@ -2,7 +2,6 @@
 <!-- [if lte IE 9]><script src="{{ site.baseurl }}/js/placeholders-3.0.2/placeholders.min.js"></script><![endif] -->
 <script src="{{ site.baseurl }}/js/moment.js-2.29.1/moment.min.js"></script>
 <script src="{{ site.baseurl }}/js/moment-timezone-0.5.33/moment-timezone-with-data-10-year-range.js"></script>
-<script src="{{ site.baseurl }}/js/js-cookie-2.2.1/js.cookie.min.js"></script>
 
 <script nonce="core">
 // -------------------------------------------------------------- //
@@ -148,42 +147,6 @@ $(document).bind('mousemove', function(e) {
     top: e.pageY
   });
 });
-}
-///////////
-// Cookie Pop
-///////////
-function cookieCheck() {
-if (Cookies.get('cookieRemove') == null && Cookies.get('cookieHide') == null) {
-} else {
-  console.log('🍪 Discovered');
-}
-}
-function cookie() {
-var $cookie = $('.cookie'),
-    $close = $('.cookie__close'),
-    $remove = $('#cookie__remove');
-$cookie.removeClass('active');
-$('.cookie__clear').click(function() {
-  Cookies.remove('cookieRemove');
-  Cookies.remove('cookieHide');
-  console.log('🍪 Cleared');
-});
-if (Cookies.get('cookieRemove') == null && Cookies.get('cookieHide') == null) {
-    $('html').addClass('cookie-active');
-    $cookie.addClass('active');
-    $close.click(function() {
-      $('html').removeClass('cookie-active');
-      $cookie.removeClass('active');
-      Cookies.set('cookieHide', 'true', { expires: 1 });
-      console.log('🍪 Recorded');
-    });
-    $remove.click(function() {
-      $('html').removeClass('cookie-active');
-      $cookie.removeClass('active');
-      Cookies.set('cookieRemove', 'true', { expires: 365 });
-      console.log('🍪 Recorded');
-    });
-}
 }
 // ----------------------------------------------------- //
 // Navigation                                           //
@@ -378,8 +341,6 @@ if ($pageLayout === 'contact') {
 // -------------------------------------------------------------- //
 function init() {
 forEach();
-cookieCheck();
-cookie();
 cursorGenerate();
 cursorReplace();
 //  loadingAnimations();
