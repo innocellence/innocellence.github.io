@@ -5501,3 +5501,18 @@ blockquote {
   font-style: normal;
   font-display: auto;
 }
+
+/* Enquiry purpose notice */
+.enquiry-notice {
+  margin-top: 12px;
+  margin-bottom: 0;
+  max-width: 36em;
+}
+.enquiry-notice a {
+  text-decoration: underline;
+}
+
+.recruitment-notice {
+  width: 100%;
+  max-width: none;
+}
